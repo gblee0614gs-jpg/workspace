@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Start-Process \"C:\\\\Users\\\\이근복\\\\workspace\\\\my-profile-site\\\\index.html\")"
+    ]
+  }
+}
